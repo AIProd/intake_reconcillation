@@ -1,0 +1,99 @@
+medications:
+  metformin:
+    - metformin
+    - glucophage
+  lisinopril:
+    - lisinopril
+    - zestril
+    - prinivil
+  amlodipine:
+    - amlodipine
+    - norvasc
+  atorvastatin:
+    - atorvastatin
+    - lipitor
+  levothyroxine:
+    - levothyroxine
+    - synthroid
+  albuterol:
+    - albuterol
+    - ventolin
+    - proair
+  insulin glargine:
+    - insulin glargine
+    - lantus
+  aspirin:
+    - aspirin
+    - acetylsalicylic acid
+allergies:
+  penicillin:
+    - penicillin
+    - pcn
+  sulfa drugs:
+    - sulfa
+    - sulfonamide
+    - sulfa drugs
+  peanuts:
+    - peanut
+    - peanuts
+  shellfish:
+    - shellfish
+  latex:
+    - latex
+conditions:
+  hypertension:
+    - hypertension
+    - high blood pressure
+    - htn
+  diabetes mellitus:
+    - diabetes
+    - dm
+    - t2dm
+    - type 2 diabetes
+    - type ii diabetes
+  hyperlipidemia:
+    - hyperlipidemia
+    - hld
+    - high cholesterol
+  asthma:
+    - asthma
+  hypothyroidism:
+    - hypothyroidism
+    - low thyroid
+  migraine:
+    - migraine
+    - migraines
+  coronary artery disease:
+    - cad
+    - coronary artery disease
+  chronic kidney disease:
+    - ckd
+    - chronic kidney disease
+symptoms:
+  headache:
+    - headache
+    - headaches
+    - head pain
+  dizziness:
+    - dizziness
+    - dizzy
+    - lightheadedness
+  nausea:
+    - nausea
+    - nauseous
+  vomiting:
+    - vomiting
+    - emesis
+  shortness of breath:
+    - shortness of breath
+    - sob
+    - breathlessness
+  chest pain:
+    - chest pain
+    - chest discomfort
+  abdominal pain:
+    - abdominal pain
+    - belly pain
+  fatigue:
+    - fatigue
+    - tiredness
